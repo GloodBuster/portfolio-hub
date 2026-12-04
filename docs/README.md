@@ -13,14 +13,14 @@ portfolio/
 └── yt-to-spotify/               # [REPO FUTURO] YouTube → Spotify Matcher (puerto 5176)
 ```
 
-## Mapa de Puertos Locales (Convención)
+## Mapa de Dominios y Puertos Locales (Convención)
 
-| Proyecto | Repo | Puerto(s) Local(es) | Estado |
-| :--- | :--- | :--- | :--- |
-| **GloodBuster Hub** | `portfolio-hub` | `http://localhost:5170` | En desarrollo (Fase 1) |
-| **Motion & Party Games** | `motion-party-games` | `https://localhost:5173` (Host), `5174` (Mando), `3001` (WS) | Prototipo MVP hecho |
-| **Anime/Manga Swipe Tracker** | `anime-swipe` | `http://localhost:5175` | Idea documentada |
-| **YouTube → Spotify Matcher** | `yt-to-spotify` | `http://localhost:5176` | Idea documentada |
+| Proyecto | Repo | Dominio objetivo | Puerto(s) Local(es) | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| **GloodBuster Hub** | `portfolio-hub` | `https://gloodbuster.dev` | `http://localhost:5170` | Listo para deploy (Docker + Nginx) |
+| **Motion & Party Games** | `motion-party-games` | `https://motion.gloodbuster.dev` | `https://localhost:5173` (Host), `5174` (Mando), `3001` (WS) | Prototipo MVP hecho |
+| **Anime/Manga Swipe Tracker** | `anime-swipe` | `https://anime.gloodbuster.dev` | `http://localhost:5175` | Idea documentada |
+| **YouTube → Spotify Matcher** | `yt-to-spotify` | `https://music.gloodbuster.dev` | `http://localhost:5176` | Idea documentada |
 
 ## Índice de Ideas y Fichas
 

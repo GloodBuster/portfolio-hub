@@ -18,6 +18,18 @@ pnpm build       # Build de producción en dist/
 pnpm preview     # Previsualización local del build
 ```
 
+## Despliegue con Docker (Dokploy / Coolify)
+
+El repositorio incluye un `Dockerfile` multi-stage (`node:22-alpine` → `nginx:1.27-alpine`) listo para desplegar en `https://gloodbuster.dev`:
+- **Puerto interno del contenedor:** `80`
+- **Healthcheck:** `GET /healthz` → `200 ok`
+- **Cache optimizado:** assets con hash en caché inmutable (`1 año`) e `index.html` sin caché para actualizaciones inmediatas.
+
+```bash
+docker build -t gloodbuster-hub .
+docker run -p 8080:80 gloodbuster-hub
+```
+
 ## Estructura
 
 ```text
