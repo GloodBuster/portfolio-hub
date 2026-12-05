@@ -18,7 +18,7 @@ portfolio/
 | Proyecto | Repo | Dominio objetivo | Puerto(s) Local(es) | Estado |
 | :--- | :--- | :--- | :--- | :--- |
 | **GloodBuster Hub** | `portfolio-hub` | `https://gloodbuster.dev` | `http://localhost:5170` | En vivo |
-| **Motion & Party Games** | `motion-party-games` | `https://motion.gloodbuster.dev` | `https://localhost:5173` (Host), `5174` (Mando), `3001` (WS) | Prototipo MVP hecho |
+| **Motion & Party Games** | `motion-party-games` | `https://motion.gloodbuster.dev` | `https://localhost:5173` (Host), `5174` (Mando), `3001` (WS) | En vivo (Prototipo MVP) |
 | **Anime/Manga Swipe Tracker** | `anime-swipe` | `https://anime.gloodbuster.dev` | `http://localhost:5175` | Idea documentada |
 | **YouTube → Spotify Matcher** | `yt-to-spotify` | `https://music.gloodbuster.dev` | `http://127.0.0.1:5176` | En vivo (MVP v1) |
 

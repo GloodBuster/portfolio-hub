@@ -61,6 +61,7 @@ export const PROJECTS: ProjectItem[] = [
     bannerGradient: 'linear-gradient(135deg, #0284c7 0%, #3730a3 55%, #1d4ed8 100%)',
     artwork: 'motion-party',
     urls: {
+      prod: 'https://motion.gloodbuster.dev',
       local: 'https://localhost:5173',
       repo: 'https://github.com/GloodBuster/motion-party-games',
     },
