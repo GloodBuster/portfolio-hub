@@ -9,10 +9,10 @@ interface ProjectArtworkProps {
 export function ProjectArtwork({ artwork, size = 'card' }: ProjectArtworkProps) {
   const heightClass =
     size === 'hero'
-      ? 'h-40 sm:h-44'
+      ? 'h-32 sm:h-36'
       : size === 'modal'
-        ? 'h-28 sm:h-32'
-        : 'h-28';
+        ? 'h-24 sm:h-28'
+        : 'h-24';
 
   if (artwork === 'motion-party') {
     return (

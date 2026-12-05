@@ -51,13 +51,13 @@ export function App() {
       />
 
       {/* Main Content Container */}
-      <div className="relative z-10 mx-auto flex min-h-dvh max-w-5xl flex-col px-5 py-7 sm:px-8 sm:py-10">
+      <div className="relative z-10 mx-auto flex min-h-dvh max-w-5xl flex-col px-5 py-4 sm:px-8 sm:py-5">
         {/* Header / Launcher Top Bar */}
         <motion.header
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
-          className="flex flex-wrap items-center justify-between gap-4 border-b border-violet-300/15 pb-6"
+          className="flex flex-wrap items-center justify-between gap-3 border-b border-violet-300/15 pb-4"
         >
           <div className="flex items-center gap-3.5">
             <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-purple-300 via-indigo-400 to-sky-400 font-[family-name:var(--font-display)] text-sm font-bold text-[#12092b] shadow-[0_0_24px_rgba(192,132,252,0.45)]">
@@ -126,10 +126,10 @@ export function App() {
         </motion.header>
 
         {/* Hero + Twin Bento Grid (sin filtros encima) */}
-        <main className="mt-7 flex-1">
+        <main className="mt-5 flex flex-1 flex-col justify-center">
           <section
             aria-label="Proyectos de GloodBuster"
-            className="grid grid-cols-1 gap-5 md:grid-cols-12"
+            className="grid grid-cols-1 gap-4 md:grid-cols-12"
           >
             {PROJECTS.map((project, index) => (
               <BentoCard
@@ -146,7 +146,7 @@ export function App() {
         </main>
 
         {/* Compact Footer */}
-        <footer className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-violet-300/15 pt-5 text-xs text-violet-300/75">
+        <footer className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-violet-300/15 pt-3.5 text-xs text-violet-300/75">
           <span className="font-mono text-[11px]">
             GloodBuster Workspace · Modo {env === 'local' ? 'Desarrollo (localhost)' : 'Producción'}
           </span>

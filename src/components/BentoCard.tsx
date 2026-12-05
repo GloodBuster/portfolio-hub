@@ -96,8 +96,8 @@ export function BentoCard({
       {/* Visual Artwork Banner */}
       <div
         className={[
-          'relative flex items-center justify-center overflow-hidden p-5',
-          isFeatured ? 'order-first md:order-last min-h-[180px] md:min-h-[230px]' : 'h-36',
+          'relative flex items-center justify-center overflow-hidden p-4',
+          isFeatured ? 'order-first md:order-last min-h-[155px] md:min-h-[190px]' : 'h-28',
         ].join(' ')}
         style={{ background: project.bannerGradient }}
       >
@@ -105,16 +105,16 @@ export function BentoCard({
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1a113c]/40 via-transparent to-white/10"
         />
-        <div className="relative z-10 w-full max-w-[260px] transition-transform duration-300 group-hover:scale-[1.04]">
+        <div className="relative z-10 w-full max-w-[240px] transition-transform duration-300 group-hover:scale-[1.04]">
           <ProjectArtwork artwork={project.artwork} size={isFeatured ? 'hero' : 'card'} />
         </div>
       </div>
 
       {/* Card Body */}
-      <div className="relative z-10 flex flex-1 flex-col justify-between gap-5 p-5 sm:p-6">
+      <div className="relative z-10 flex flex-1 flex-col justify-between gap-3.5 p-4 sm:p-5">
         <div>
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#120b2c]/65 px-2.5 py-1 font-mono text-[11px] font-semibold text-violet-50">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#120b2c]/65 px-2.5 py-0.5 font-mono text-[10.5px] font-semibold text-violet-50">
               <span
                 className="h-2 w-2 rounded-full"
                 style={{
@@ -131,22 +131,22 @@ export function BentoCard({
 
           <h2
             className={[
-              'mt-3 font-[family-name:var(--font-display)] font-bold tracking-tight text-white',
-              isFeatured ? 'text-2xl sm:text-[26px]' : 'text-xl',
+              'mt-2.5 font-[family-name:var(--font-display)] font-bold tracking-tight text-white',
+              isFeatured ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl',
             ].join(' ')}
           >
             {project.name}
           </h2>
 
-          <p className="mt-1.5 text-sm leading-relaxed text-violet-200/85">
+          <p className="mt-1 text-xs leading-relaxed text-violet-200/85 sm:text-sm">
             {project.tagline}
           </p>
 
-          <div className="mt-4 flex flex-wrap gap-1.5">
+          <div className="mt-3 flex flex-wrap gap-1.5">
             {project.tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-md border border-violet-200/10 bg-white/[0.07] px-2 py-0.5 font-mono text-[10.5px] text-violet-100/90"
+                className="rounded-md border border-violet-200/10 bg-white/[0.07] px-2 py-0.5 font-mono text-[10px] text-violet-100/90"
               >
                 {tag}
               </span>
@@ -155,7 +155,7 @@ export function BentoCard({
         </div>
 
         {/* Card Footer */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-violet-300/15 pt-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-violet-300/15 pt-3">
           <span className="truncate font-mono text-[11px] text-violet-300/75">
             {activeUrl ?? (env === 'prod' ? 'Deploy pendiente' : 'Sin puerto local')}
           </span>
