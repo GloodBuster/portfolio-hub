@@ -181,8 +181,6 @@ export function BentoCard({
             {launchable && activeUrl ? (
               <a
                 href={activeUrl}
-                target="_blank"
-                rel="noreferrer"
                 onClick={(e) => e.stopPropagation()}
                 style={{ backgroundColor: project.accent }}
                 className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition hover:brightness-110 xl:px-4 xl:py-2 xl:text-[13px]"

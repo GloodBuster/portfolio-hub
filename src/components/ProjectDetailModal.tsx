@@ -166,8 +166,6 @@ export function ProjectDetailModal({ project, env, onClose }: ProjectDetailModal
                   {isProjectLaunchable(project, env) && getActiveUrl(project, env) ? (
                     <a
                       href={getActiveUrl(project, env)}
-                      target="_blank"
-                      rel="noreferrer"
                       style={{ backgroundColor: project.accent }}
                       className="inline-flex items-center gap-1.5 rounded-lg px-4 py-2 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition hover:brightness-110"
                     >
