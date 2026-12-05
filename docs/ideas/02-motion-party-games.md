@@ -26,10 +26,7 @@ Ya existe un monorepo funcional (`pnpm`) con el primer minijuego **Bolos 3D (MVP
 
 ## 3. Próximos Pasos (cuando retomemos este repo)
 
-1. **Despliegue público e integración con GloodBuster Hub:**
-   - Desplegar `host-web` y `controller-mobile` en HTTPS real (necesario para sensores IMU en iOS/Android sin certificados autofirmados) y `signaling-server` en un servicio WebSocket (Render / Fly.io / Railway).
-   - Conectar la URL de producción en `portfolio-hub/src/data/projects.ts`.
-2. **Pulido de experiencia en Bolos 3D:**
-   - Calibración más intuitiva del swing, soporte multijugador por turnos más pulido y mejoras visuales/sonoras.
-3. **Expansión a Party Games (multi-juego):**
-   - Menú lobby de juegos dentro de la plataforma y nuevos minijuegos que aprovechen el teléfono como mando (ej. dardos, tenis, minigolf, trivia/reacción).
+- [x] **Despliegue público e integración con GloodBuster Hub:** desplegado en `https://motion.gloodbuster.dev` (Host `/` + Mando `/controller/` + Signaling `/ws` en 1 contenedor Docker con HTTPS real).
+- [ ] **Rediseño visual completo de la interfaz (Host + Mando móvil):** adaptar el HUD, el panel QR, el marcador y la pantalla del mando móvil al estilo visual del ecosistema GloodBuster (estética morado oscuro neón + acentos cian/azul eléctricos, transiciones cuidadas y sin scroll innecesario).
+- [ ] **Pulido de experiencia en Bolos 3D:** calibración más intuitiva del swing, soporte multijugador por turnos más pulido y mejoras visuales/sonoras.
+- [ ] **Expansión a Party Games (multi-juego):** menú lobby de juegos dentro de la plataforma y nuevos minijuegos que aprovechen el teléfono como mando (ej. dardos, tenis, minigolf, trivia/reacción).

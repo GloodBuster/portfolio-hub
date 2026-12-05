@@ -73,8 +73,8 @@ export const PROJECTS: ProjectItem[] = [
       'Emparejamiento instantáneo por código QR con WebRTC P2P + WebSocket fallback',
     ],
     nextSteps: [
-      'Desplegar en HTTPS público y conectar la URL de producción a este Hub',
-      'Pulir calibración del swing y soporte multijugador por turnos',
+      'Rediseñar la interfaz completa (Host + Mando móvil) alineada al estilo GloodBuster',
+      'Pulir calibración de swing y multijugador por turnos en Bolos 3D',
       'Sumar nuevos minijuegos party (dardos, tenis, reacción rápida)',
     ],
   },
