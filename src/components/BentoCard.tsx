@@ -96,8 +96,10 @@ export function BentoCard({
       {/* Visual Artwork Banner */}
       <div
         className={[
-          'relative flex items-center justify-center overflow-hidden p-4',
-          isFeatured ? 'order-first md:order-last min-h-[155px] md:min-h-[190px]' : 'h-28',
+          'relative flex items-center justify-center overflow-hidden p-3 sm:p-4',
+          isFeatured
+            ? 'order-first md:order-last min-h-[165px] md:min-h-[205px]'
+            : 'h-32 sm:h-36',
         ].join(' ')}
         style={{ background: project.bannerGradient }}
       >
@@ -105,7 +107,7 @@ export function BentoCard({
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1a113c]/40 via-transparent to-white/10"
         />
-        <div className="relative z-10 w-full max-w-[240px] transition-transform duration-300 group-hover:scale-[1.04]">
+        <div className="relative z-10 flex w-full max-w-[290px] items-center justify-center transition-transform duration-300 group-hover:scale-[1.04] xl:max-w-[330px]">
           <ProjectArtwork artwork={project.artwork} size={isFeatured ? 'hero' : 'card'} />
         </div>
       </div>
@@ -114,7 +116,7 @@ export function BentoCard({
       <div className="relative z-10 flex flex-1 flex-col justify-between gap-3.5 p-4 sm:p-5">
         <div>
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#120b2c]/65 px-2.5 py-0.5 font-mono text-[10.5px] font-semibold text-violet-50">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#120b2c]/65 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-violet-50 xl:text-xs">
               <span
                 className="h-2 w-2 rounded-full"
                 style={{
@@ -124,7 +126,7 @@ export function BentoCard({
               />
               {project.statusLabel}
             </span>
-            <span className="font-mono text-[11px] text-violet-300/80">
+            <span className="font-mono text-[11px] text-violet-300/80 xl:text-xs">
               {project.order} · {project.category}
             </span>
           </div>
@@ -132,13 +134,15 @@ export function BentoCard({
           <h2
             className={[
               'mt-2.5 font-[family-name:var(--font-display)] font-bold tracking-tight text-white',
-              isFeatured ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl',
+              isFeatured
+                ? 'text-2xl xl:text-[28px]'
+                : 'text-xl xl:text-2xl',
             ].join(' ')}
           >
             {project.name}
           </h2>
 
-          <p className="mt-1 text-xs leading-relaxed text-violet-200/85 sm:text-sm">
+          <p className="mt-1 text-sm leading-relaxed text-violet-200/85 xl:text-[15px]">
             {project.tagline}
           </p>
 
@@ -146,7 +150,7 @@ export function BentoCard({
             {project.tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-md border border-violet-200/10 bg-white/[0.07] px-2 py-0.5 font-mono text-[10px] text-violet-100/90"
+                className="rounded-md border border-violet-200/10 bg-white/[0.07] px-2.5 py-0.5 font-mono text-[10.5px] text-violet-100/90 xl:text-[11px]"
               >
                 {tag}
               </span>
@@ -156,7 +160,7 @@ export function BentoCard({
 
         {/* Card Footer */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-violet-300/15 pt-3">
-          <span className="truncate font-mono text-[11px] text-violet-300/75">
+          <span className="truncate font-mono text-[11px] text-violet-300/75 xl:text-xs">
             {activeUrl ?? (env === 'prod' ? 'Deploy pendiente' : 'Sin puerto local')}
           </span>
 
@@ -168,7 +172,7 @@ export function BentoCard({
                 rel="noreferrer"
                 onClick={(e) => e.stopPropagation()}
                 aria-label={`Abrir repositorio de ${project.name} en GitHub`}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-violet-300/20 bg-white/[0.06] text-violet-100 transition hover:border-violet-200/45 hover:bg-white/15"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-violet-300/20 bg-white/[0.06] text-violet-100 transition hover:border-violet-200/45 hover:bg-white/15 xl:h-9 xl:w-9"
               >
                 <GithubIcon className="h-4 w-4" />
               </a>
@@ -181,7 +185,7 @@ export function BentoCard({
                 rel="noreferrer"
                 onClick={(e) => e.stopPropagation()}
                 style={{ backgroundColor: project.accent }}
-                className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition hover:brightness-110"
+                className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition hover:brightness-110 xl:px-4 xl:py-2 xl:text-[13px]"
               >
                 Abrir App
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -189,7 +193,7 @@ export function BentoCard({
             ) : (
               <span
                 style={{ backgroundColor: project.accent }}
-                className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition group-hover:brightness-110"
+                className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 font-[family-name:var(--font-display)] text-xs font-bold text-[#100826] transition group-hover:brightness-110 xl:px-4 xl:py-2 xl:text-[13px]"
               >
                 <FileText className="h-3.5 w-3.5" />
                 Ver Ficha

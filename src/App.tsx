@@ -51,7 +51,7 @@ export function App() {
       />
 
       {/* Main Content Container */}
-      <div className="relative z-10 mx-auto flex min-h-dvh max-w-5xl flex-col px-5 py-4 sm:px-8 sm:py-5">
+      <div className="relative z-10 mx-auto flex min-h-dvh max-w-6xl flex-col px-5 py-4 sm:px-8 sm:py-5">
         {/* Header / Launcher Top Bar */}
         <motion.header
           initial={{ opacity: 0, y: -10 }}
@@ -60,20 +60,20 @@ export function App() {
           className="flex flex-wrap items-center justify-between gap-3 border-b border-violet-300/15 pb-4"
         >
           <div className="flex items-center gap-3.5">
-            <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-purple-300 via-indigo-400 to-sky-400 font-[family-name:var(--font-display)] text-sm font-bold text-[#12092b] shadow-[0_0_24px_rgba(192,132,252,0.45)]">
+            <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-purple-300 via-indigo-400 to-sky-400 font-[family-name:var(--font-display)] text-sm font-bold text-[#12092b] shadow-[0_0_24px_rgba(192,132,252,0.45)] xl:h-11 xl:w-11 xl:text-base">
               GB
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="font-[family-name:var(--font-display)] text-xl font-bold tracking-tight text-white">
+                <h1 className="font-[family-name:var(--font-display)] text-xl font-bold tracking-tight text-white xl:text-2xl">
                   GloodBuster
                 </h1>
-                <span className="inline-flex items-center gap-1 rounded-full border border-fuchsia-300/25 bg-fuchsia-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-fuchsia-200">
+                <span className="inline-flex items-center gap-1 rounded-full border border-fuchsia-300/25 bg-fuchsia-500/15 px-2 py-0.5 font-mono text-[10px] font-semibold text-fuchsia-200 xl:text-[11px]">
                   <Sparkles className="h-2.5 w-2.5" />
                   HUB
                 </span>
               </div>
-              <p className="font-mono text-[11px] text-violet-300/80">
+              <p className="font-mono text-[11px] text-violet-300/80 xl:text-xs">
                 PROYECTOS, PROTOTIPOS E IDEAS · {PROJECTS.length} REPOS
               </p>
             </div>
@@ -125,11 +125,11 @@ export function App() {
           </div>
         </motion.header>
 
-        {/* Hero + Twin Bento Grid (sin filtros encima) */}
-        <main className="mt-6 flex-1">
+        {/* Hero + Twin Bento Grid */}
+        <main className="mt-5 flex-1">
           <section
             aria-label="Proyectos de GloodBuster"
-            className="grid grid-cols-1 gap-4 md:grid-cols-12"
+            className="grid grid-cols-1 gap-4 md:grid-cols-12 xl:gap-5"
           >
             {PROJECTS.map((project, index) => (
               <BentoCard
