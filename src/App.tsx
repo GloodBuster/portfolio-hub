@@ -126,7 +126,7 @@ export function App() {
         </motion.header>
 
         {/* Hero + Twin Bento Grid (sin filtros encima) */}
-        <main className="mt-5 flex flex-1 flex-col justify-center">
+        <main className="mt-6 flex-1">
           <section
             aria-label="Proyectos de GloodBuster"
             className="grid grid-cols-1 gap-4 md:grid-cols-12"

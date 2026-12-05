@@ -269,23 +269,23 @@ export function ProjectArtwork({ artwork, size = 'card' }: ProjectArtworkProps) 
 
       {/* Already in playlist pill */}
       <rect
-        x="154"
+        x="144"
         y="84"
-        width="60"
-        height="19"
-        rx="9.5"
+        width="76"
+        height="20"
+        rx="10"
         fill="#052e16"
-        fillOpacity="0.78"
+        fillOpacity="0.82"
         stroke="#86efac"
         strokeWidth="1.2"
       />
       <text
-        x="184"
-        y="97"
+        x="182"
+        y="97.5"
         textAnchor="middle"
         fill="#bbf7d0"
         fontFamily="JetBrains Mono, monospace"
-        fontSize="9"
+        fontSize="8.5"
         fontWeight="700"
       >
         ✓ EN LISTA
