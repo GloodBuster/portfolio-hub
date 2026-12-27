@@ -45,6 +45,10 @@ Priorizar **4–5 técnicas muy pulidas** (VFX + audio + respuesta táctil/visua
   - Objetivos/maldiciones aparecen flotando sobre el video de la cámara; hay que cargar y lanzar técnicas con las manos para destruirlos en 45 segundos (combos, puntaje y jefe final que requiere *Hollow Purple*).
 - **⚡ Modo "Secuencia de Sellos":**
   - Encadenar 3–4 gestos en orden contra reloj para desatar una técnica definitiva.
+- **🎙️ Activación opcional Gesto + Voz (`Web Speech API`):**
+  - Permitir activar o potenciar la técnica al decir su nombre en voz alta mientras haces la pose (ej. *"Expansión de Dominio"*, *"Hollow Purple"*, *"Kamehameha"*), con soporte opcional para no obligar a usar micrófono.
+- **⚔️ Modo Duelo 1v1 (Misma Cámara):**
+  - Dividir el cuadro en lado izquierdo y derecho para que dos personas frente a la misma cámara carguen y choquen poderes entre sí (ej. *Hollow Purple* vs. *Kamehameha* con barra de choque en el centro).
 
 ---
 
@@ -65,5 +69,14 @@ Priorizar **4–5 técnicas muy pulidas** (VFX + audio + respuesta táctil/visua
 ## 5. Hoja de Ruta Sugerida
 
 - **Fase 1 (MVP):** Cámara + MediaPipe Hands + **Gojo (Rojo + Azul → Hollow Purple con disparo, partículas, sonido y screen shake)** + **Rasengan** + botón de **Grabar Clip**.
-- **Fase 2:** Sumar **Kamehameha**, **Chidori** y **Unlimited Void** con cambio de fondo en tiempo real.
-- **Fase 3:** Agregar el **Mini-juego AR de Caza de Maldiciones** y anclar la app al Hub de `gloodbuster.dev`.
+- **Fase 2:** Sumar **Kamehameha**, **Chidori**, **Unlimited Void** con cambio de fondo en tiempo real y activación opcional por **voz (`Web Speech API`)**.
+- **Fase 3:** Agregar el **Mini-juego AR de Caza de Maldiciones**, el **Modo Duelo 1v1 en la misma cámara** y anclar la app al Hub de `gloodbuster.dev`.
+
+---
+
+## 6. Referencias Investigadas (Validación del Stack)
+
+- **`m0Corut/jjk-limitless-ar` y `montasirmoyen/domain-expansion`:** Demos web con MediaPipe Hand Landmarker + Three.js para Rojo/Azul/Hollow Purple y Dominios (Unlimited Void / Malevolent Shrine).
+- **`natsu90/jjk`:** Referencia de integración combinando gestos de mano + reconocimiento de voz (`Web Speech API`).
+- **`MicroClub-USTHB/JutsuHandSigns`:** Referencia de detección de secuencias de sellos ninja con MediaPipe y modo **1v1 PvP** compartiendo la misma webcam.
+- **Diferenciador clave de nuestra versión:** Reunir múltiples animes en una sola web app desplegada en vivo (PC + móvil sin instalar nada), con VFX/audio pulidos, grabación de clips y modos jugables.
